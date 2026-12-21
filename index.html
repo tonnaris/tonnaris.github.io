@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--panel:light-dark(#f3f5fa,#0d1a3d);--ink:light-dark(#141a2b,#e8ecf6);--mute:light-dark(#4f5873,#a3adc8);--band:#0b1f4b;--acc:light-dark(#c40e52,#ff4f8f);--line:light-dark(#dde2ee,#1d2c55)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--panel:light-dark(#f3f5fa,#0d1a3d);--ink:light-dark(#141a2b,#e8ecf6);--mute:light-dark(#4f5873,#a3adc8);--band:#0b1f4b;--acc:light-dark(#1f5fa8,#7fb2ec);--line:light-dark(#dde2ee,#1d2c55)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
@@ -26,12 +26,12 @@ nav a:hover,nav a:focus-visible{background:#1a3372;color:#fff;outline:none}
 header{background:var(--band);color:#fff}
 header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:56px 64px}
 header h1{font-size:clamp(36px,6vw,56px)}
-.role{font-size:20px;color:#ffd1e2;margin:12px 0 18px;font-weight:500}
+.role{font-size:20px;color:#cfe0f5;margin:12px 0 18px;font-weight:500}
 header p{color:#d6def3;max-width:60ch;margin:0 0 24px}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff}
-.btn.p{background:#e0115f;border-color:#e0115f}
-.btn:focus-visible{outline:3px solid #ffd1e2;outline-offset:2px}
+.btn.p{background:#2f6fb8;border-color:#2f6fb8}
+.btn:focus-visible{outline:3px solid #cfe0f5;outline-offset:2px}
 .robot{width:100%;height:auto;max-height:440px}
 .pulse{animation:flow 1.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-22}}
@@ -102,23 +102,23 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <svg class="robot" viewBox="0 0 520 370" role="img" aria-label="Vertical diagram of external optical alignment: a TO-Can laser on an XYZ stage is moved under a fixed lens barrel and fiber, with power meter feedback">
 <g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3">
 <path class="pulse" d="M200 52 V30 C200 14 214 10 236 10 H300 C320 10 330 18 330 30" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
-<rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#ff8fb8">peak dBm</text>
+<rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#9cc7f5">peak dBm</text>
 <rect x="191" y="52" width="18" height="50" rx="4" fill="#fff"/>
 <text x="226" y="92">fiber (fixed)</text>
-<path d="M200 102 L184 142 L216 142 Z" fill="#ff5c99" opacity=".7"/>
+<path d="M200 102 L184 142 L216 142 Z" fill="#7fb2ec" opacity=".7"/>
 <rect x="156" y="142" width="88" height="80" rx="8" fill="#3a5299"/>
 <rect x="156" y="142" width="10" height="80" rx="4" fill="#4a64ad"/><rect x="234" y="142" width="10" height="80" rx="4" fill="#4a64ad"/>
-<path d="M176 182 L224 182" stroke="#ff5c99" stroke-width="0"/>
+<path d="M176 182 L224 182" stroke="#7fb2ec" stroke-width="0"/>
 <ellipse cx="200" cy="182" rx="30" ry="11" fill="#c9d4f2" opacity=".95"/>
 <text x="258" y="187">lens barrel (fixed)</text>
-<path d="M200 250 L178 222 L222 222 Z" fill="#ff5c99" opacity=".4"/>
+<path d="M200 250 L178 222 L222 222 Z" fill="#7fb2ec" opacity=".4"/>
 <rect x="188" y="246" width="24" height="6" rx="2" fill="#bfe6ff"/>
 <rect x="172" y="252" width="56" height="46" rx="6" fill="#8fa3d9"/>
-<rect x="194" y="262" width="12" height="14" rx="2" fill="#e0115f"/>
+<rect x="194" y="262" width="12" height="14" rx="2" fill="#d9483b"/>
 <rect x="160" y="298" width="80" height="10" rx="2" fill="#c9d4f2"/>
 <g stroke="#c9d4f2" stroke-width="3"><line x1="184" y1="308" x2="184" y2="326"/><line x1="200" y1="308" x2="200" y2="326"/><line x1="216" y1="308" x2="216" y2="326"/></g>
-<rect x="126" y="326" width="148" height="34" rx="5" fill="#e0115f"/><text x="200" y="348" text-anchor="middle" fill="#fff" font-weight="700">XYZ stage</text>
-<g stroke="#ffd1e2" stroke-width="2" fill="none"><path d="M164 275 h-30 M142 268 l-8 7 8 7"/><path d="M236 275 h30 M258 268 l8 7 -8 7"/><path d="M118 300 v-26 M111 282 l7 -8 7 8"/></g>
+<rect x="126" y="326" width="148" height="34" rx="5" fill="#2f6fb8"/><text x="200" y="348" text-anchor="middle" fill="#fff" font-weight="700">XYZ stage</text>
+<g stroke="#cfe0f5" stroke-width="2" fill="none"><path d="M164 275 h-30 M142 268 l-8 7 8 7"/><path d="M236 275 h30 M258 268 l8 7 -8 7"/><path d="M118 300 v-26 M111 282 l7 -8 7 8"/></g>
 <text x="258" y="262" font-weight="700" fill="#fff">TO-Can (moves)</text>
 <text x="292" y="300" font-size="13">External optical alignment:</text>
 <text x="292" y="318" font-size="13">the TO-Can is scanned in X, Y, Z</text>
