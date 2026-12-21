@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naris Asawalertsak</title>
-<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn TO-Can to fiber optical alignment diagram and white content sections, like an academic homepage or online CV.">
+<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn vertical TO-Can to fiber optical alignment diagram and white content sections, like an academic homepage or online CV.">
 <meta name="description" content="Naris Asawalertsak, Ph.D. Process engineer (NPI) in precision assembly, laser test and robotics. Experience, skills, publications, awards and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
@@ -32,7 +32,7 @@ header p{color:#d6def3;max-width:60ch;margin:0 0 24px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff}
 .btn.p{background:#e0115f;border-color:#e0115f}
 .btn:focus-visible{outline:3px solid #ffd1e2;outline-offset:2px}
-.robot{width:100%;height:auto}
+.robot{width:100%;height:auto;max-height:440px}
 .pulse{animation:flow 1.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-22}}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
@@ -99,31 +99,31 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <p>NPI process engineer who takes laser modules from trial builds toward production, with hands-on eutectic die bonding, external optical alignment (TO-Can to lens barrel and fiber) on motion stages, laser die IV testing, and jig and fixture design. I use DOE, SPC, Gage R&amp;R and Cpk to qualify and control processes. I also bring automation skills (FANUC robot teaching, PLC, machine vision), project leadership of a 10-person robotics team, and a Ph.D. in robotics from VISTEC (2025).</p>
 <div class="btns"><a class="btn p" href="resume.pdf">Download resume (PDF)</a><a class="btn" href="#contact">Contact me</a></div>
 </div>
-<svg class="robot" viewBox="0 0 520 300" role="img" aria-label="Diagram of external optical alignment: a TO-Can laser shines through a lens barrel into a fiber held on an XYZ motion stage, with power meter feedback">
-<g font-family="Red Hat Text,sans-serif" font-size="13" fill="#d6def3">
-<rect x="10" y="226" width="500" height="12" rx="3" fill="#1a3372"/>
-<g stroke="#c9d4f2" stroke-width="3"><line x1="12" y1="138" x2="40" y2="138"/><line x1="12" y1="155" x2="40" y2="155"/><line x1="12" y1="172" x2="40" y2="172"/></g>
-<rect x="40" y="112" width="12" height="86" rx="2" fill="#c9d4f2"/>
-<rect x="52" y="124" width="58" height="62" rx="6" fill="#8fa3d9"/>
-<rect x="106" y="142" width="6" height="26" rx="2" fill="#bfe6ff"/>
-<rect x="62" y="149" width="14" height="12" rx="2" fill="#e0115f"/>
-<text x="76" y="104" text-anchor="middle">TO-Can</text>
-<path d="M112 155 L178 136 L178 174 Z" fill="#ff5c99" opacity=".35"/>
-<rect x="178" y="116" width="108" height="78" rx="8" fill="#3a5299"/>
-<rect x="178" y="116" width="108" height="10" rx="4" fill="#4a64ad"/><rect x="178" y="184" width="108" height="10" rx="4" fill="#4a64ad"/>
-<ellipse cx="232" cy="155" rx="11" ry="28" fill="#c9d4f2" opacity=".95"/>
-<path d="M243 140 L286 150 L286 160 L243 170 Z" fill="#ff5c99" opacity=".45"/>
-<text x="232" y="104" text-anchor="middle">lens barrel</text>
-<path d="M286 150 L348 154 L348 156 L286 160 Z" fill="#ff5c99" opacity=".7"/>
-<rect x="348" y="146" width="56" height="18" rx="4" fill="#fff"/>
-<path d="M404 155 C440 155 450 150 470 150" stroke="#fff" stroke-width="3" fill="none"/>
-<text x="376" y="136" text-anchor="middle">fiber</text>
-<rect x="336" y="186" width="96" height="40" rx="5" fill="#3a5299"/><text x="384" y="211" text-anchor="middle">XYZ stage</text>
-<g stroke="#ffd1e2" stroke-width="2" fill="none"><path d="M376 186 v-14"/><path d="M440 206 h22 M454 199 l8 7 -8 7"/><path d="M336 206 h-18 M326 199 l-8 7 8 7"/></g>
-<path class="pulse" d="M470 150 C505 150 505 60 455 60 L410 60" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
-<rect x="326" y="36" width="84" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="368" y="56" text-anchor="middle" font-size="12">power meter</text><text x="368" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#ff8fb8">peak dBm</text>
-<text x="10" y="266" font-size="14">External optical alignment: TO-Can to lens barrel to fiber,</text>
-<text x="10" y="286" font-size="14">scanned on an XYZ stage and locked at peak power</text>
+<svg class="robot" viewBox="0 0 520 370" role="img" aria-label="Vertical diagram of external optical alignment: a TO-Can laser on an XYZ stage is moved under a fixed lens barrel and fiber, with power meter feedback">
+<g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3">
+<path class="pulse" d="M200 52 V30 C200 14 214 10 236 10 H300 C320 10 330 18 330 30" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#ff8fb8">peak dBm</text>
+<rect x="191" y="52" width="18" height="50" rx="4" fill="#fff"/>
+<text x="226" y="92">fiber (fixed)</text>
+<path d="M200 102 L184 142 L216 142 Z" fill="#ff5c99" opacity=".7"/>
+<rect x="156" y="142" width="88" height="80" rx="8" fill="#3a5299"/>
+<rect x="156" y="142" width="10" height="80" rx="4" fill="#4a64ad"/><rect x="234" y="142" width="10" height="80" rx="4" fill="#4a64ad"/>
+<path d="M176 182 L224 182" stroke="#ff5c99" stroke-width="0"/>
+<ellipse cx="200" cy="182" rx="30" ry="11" fill="#c9d4f2" opacity=".95"/>
+<text x="258" y="187">lens barrel (fixed)</text>
+<path d="M200 250 L178 222 L222 222 Z" fill="#ff5c99" opacity=".4"/>
+<rect x="188" y="246" width="24" height="6" rx="2" fill="#bfe6ff"/>
+<rect x="172" y="252" width="56" height="46" rx="6" fill="#8fa3d9"/>
+<rect x="194" y="262" width="12" height="14" rx="2" fill="#e0115f"/>
+<rect x="160" y="298" width="80" height="10" rx="2" fill="#c9d4f2"/>
+<g stroke="#c9d4f2" stroke-width="3"><line x1="184" y1="308" x2="184" y2="326"/><line x1="200" y1="308" x2="200" y2="326"/><line x1="216" y1="308" x2="216" y2="326"/></g>
+<rect x="126" y="326" width="148" height="34" rx="5" fill="#e0115f"/><text x="200" y="348" text-anchor="middle" fill="#fff" font-weight="700">XYZ stage</text>
+<g stroke="#ffd1e2" stroke-width="2" fill="none"><path d="M164 275 h-30 M142 268 l-8 7 8 7"/><path d="M236 275 h30 M258 268 l8 7 -8 7"/><path d="M118 300 v-26 M111 282 l7 -8 7 8"/></g>
+<text x="258" y="262" font-weight="700" fill="#fff">TO-Can (moves)</text>
+<text x="292" y="300" font-size="13">External optical alignment:</text>
+<text x="292" y="318" font-size="13">the TO-Can is scanned in X, Y, Z</text>
+<text x="292" y="336" font-size="13">under the lens barrel and fiber,</text>
+<text x="292" y="354" font-size="13">then locked at peak power</text>
 </g>
 </svg>
 </div></header>
