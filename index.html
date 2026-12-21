@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naris Asawalertsak</title>
-<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn TO-Can active alignment diagram with peak search and spot-center panels and white content sections, like an academic homepage or online CV.">
+<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn TO-Can active alignment diagram with peak search and spot-center panels that opens a small 3D alignment game and white content sections, like an academic homepage or online CV.">
 <meta name="description" content="Naris Asawalertsak, Ph.D. Process engineer (NPI) in precision assembly, laser test and robotics. Experience, skills, publications, awards and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
@@ -72,6 +72,17 @@ h3.sub{font-size:22px;margin:32px 0 6px}
 .evd{color:var(--acc);font-size:14px;font-weight:700;padding:14px 16px 0}
 .evt{font:700 17px/1.3 "Red Hat Display",sans-serif;padding:4px 16px 4px}
 .evn{color:var(--mute);font-size:14px;padding:0 16px 16px;margin-top:auto}
+.playbtn{all:unset;display:block;position:relative;cursor:pointer;border-radius:16px}
+.playbtn:focus-visible{outline:3px solid #cfe0f5;outline-offset:4px}
+.playbtn:hover .robot{filter:brightness(1.12)}
+.playtag{display:table;margin:14px auto 0;background:#2f6fb8;color:#fff;font-weight:700;border-radius:99px;padding:10px 18px;white-space:nowrap;box-shadow:0 6px 18px rgb(0 0 0/.35);transition:transform .2s}
+.playbtn:hover .playtag{transform:scale(1.06)}
+#gdlg{width:min(1200px,96vw);height:min(820px,92vh);max-height:none;background:#180d24;color:#fff}
+#gdlg .gbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 10px 8px 16px;height:56px}
+#gdlg .gbar span{display:flex;gap:10px;align-items:center}#gdlg .gbar a{color:#cfe0f5}
+#gdlg button{min-width:44px;min-height:44px;border-radius:10px;border:0;background:#2b1a40;color:#fff;font:inherit;cursor:pointer}
+#gframe{display:block;width:100%;height:calc(100% - 56px);border:0}
+@media(max-width:600px){#gdlg .gbar b{font-size:14px}}
 dialog{border:0;border-radius:16px;padding:0;width:min(960px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgb(5 10 25/.8)}
 .dh{display:flex;gap:12px;justify-content:space-between;padding:18px 20px}
@@ -100,7 +111,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <p>NPI process engineer who takes laser modules from trial builds toward production, with hands-on eutectic die bonding, external optical alignment (TO-Can to lens barrel and fiber) on motion stages, laser die IV testing, and jig and fixture design. I use DOE, SPC, Gage R&amp;R and Cpk to qualify and control processes. I also bring automation skills (FANUC robot teaching, PLC, machine vision), project leadership of a 10-person robotics team, and a Ph.D. in robotics from VISTEC (2025).</p>
 <div class="btns"><a class="btn p" href="resume.pdf">Download resume (PDF)</a><a class="btn" href="#contact">Contact me</a></div>
 </div>
-<svg class="robot" viewBox="0 0 640 370" role="img" aria-label="Active alignment diagram: a TO-Can on an XYZ stage is moved under a fixed lens barrel and fiber. Power meter feedback drives a peak search, then the center of the spot area is found.">
+<button class="playbtn" id="play" aria-label="Play the alignment game"><svg class="robot" viewBox="0 0 640 370" role="img" aria-label="Active alignment diagram: a TO-Can on an XYZ stage is moved under a fixed lens barrel and fiber. Power meter feedback drives a peak search, then the center of the spot area is found.">
 <g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3">
 <path class="pulse" d="M200 52 V30 C200 14 214 10 236 10 H300 C320 10 330 18 330 30" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
 <rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#9cc7f5">peak dBm</text>
@@ -141,7 +152,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <circle cx="558" cy="274" r="3" fill="#d9483b"/>
 <text x="460" y="342" font-size="11">dots: spot edges at power threshold</text><text x="460" y="355" font-size="11"><tspan fill="#ff7a6b">red: peak</tspan> · cross: spot center</text>
 </g>
-</svg>
+</svg><span class="playtag">▶ Play the alignment game</span></button>
 </div></header>
 
 <div class="facts wrap" style="padding:0;max-width:none">
@@ -182,6 +193,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <p style="margin-top:-12px;color:var(--mute)">Conferences, research exchanges and workshops. Tap an event to see its photos.</p>
 <div class="evg" id="evs"></div>
 </div></section>
+<dialog id="gdlg" aria-label="Alignment game"><div class="gbar"><b>Align the laser: a small game about my work</b><span><a href="game/index.html">Open full screen</a><button id="gclose" aria-label="Close">✕</button></span></div><iframe id="gframe" title="Align the laser game"></iframe></dialog>
 <dialog id="dlg"><div class="dh"><div><h3 id="dlgh"></h3><p id="dlgm"></p></div><button id="close" aria-label="Close">✕</button></div>
 <div class="strip" id="strip"></div>
 <div class="dn"><button id="prev">Previous</button><button id="next">Next</button></div></dialog>
@@ -224,6 +236,10 @@ const mv=d=>{const st=document.getElementById("strip");st.scrollBy({left:d*st.cl
 document.getElementById("prev").onclick=()=>mv(-1);document.getElementById("next").onclick=()=>mv(1);
 document.getElementById("close").onclick=()=>dlg.close();
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+const gd=document.getElementById("gdlg"),gf=document.getElementById("gframe");
+document.getElementById("play").onclick=()=>{if(!gf.src)gf.src="game/index.html";gd.showModal()};
+document.getElementById("gclose").onclick=()=>gd.close();
+gd.addEventListener("click",e=>{if(e.target===gd)gd.close()});
 dlg.addEventListener("keydown",e=>{if(e.key=="ArrowLeft")mv(-1);if(e.key=="ArrowRight")mv(1)});
 document.getElementById("res").innerHTML=[
 ["2019 – 2025","Ph.D. Research","Bio-inspired Robotics and Neural Engineering Lab, VISTEC",["Adaptive neural control: developed soft robot controllers that learn online and use laser and flex sensor data to detect abnormal states","Friction: tested how surface texture, drive frequency and substrate affect robot motion","Materials: compared silicone and iron powder mixtures for friction and adhesion (co-author)","Magnetics: built a small robot with electromagnetic legs that crawls on metal surfaces"]],
