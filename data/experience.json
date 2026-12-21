@@ -1,0 +1,50 @@
+[
+  {
+    "dates": "Apr 2026 – Present",
+    "title": "Process Engineer, NPI Team",
+    "company": "Focuz Manufacturing Co., Ltd. · Pathum Thani, Thailand · contract manufacturer (EMS/ODM) of optoelectronic and precision electromechanical modules",
+    "points": [
+      "Take new products from trial builds toward the production line, choosing processes that fit machine limits, build time and customer quality standards, and solving problems found in trials",
+      "Design experiments (DOE), run Gage R&R and Cpk studies, and track die-to-submount X, Y and angle offsets and alignment output power on SPC control charts",
+      "Set up and commissioned a eutectic die bonding machine for laser module assembly",
+      "Developed active alignment software for TOSA (transmitter optical sub-assembly), integrating motion stages and power meter feedback",
+      "Developed an IV (current-voltage) test system for laser die characterization"
+    ],
+    "current": true
+  },
+  {
+    "dates": "Apr 2025 – Mar 2026",
+    "title": "Project Leader, Industrial Inspection Robotics (Postdoctoral Researcher)",
+    "company": "VISTEC · Rayong, Thailand",
+    "points": [
+      "Led a cross-functional team of about 10 on HERO2.1 (TRL 7), a robot developed with an oil and gas partner that inspects pressure vessels for corrosion and cracks",
+      "Ran weekly meetings across mechanical, electrical, software and procurement work, and planned milestones from design to pilot-plant and field tests"
+    ]
+  },
+  {
+    "dates": "2023",
+    "title": "Industry projects during Ph.D.",
+    "company": "VISTEC · Rayong, Thailand",
+    "points": [
+      "MC-PIG, with an industry partner: led testing of a speed control module for pipeline inspection gauges, with field tests on a 12-inch, 21-meter pipeline; assisted with mechanical design",
+      "RIS-MO: developed a mobile robot lab assistant that picks up sample bottles and delivers them to users; demonstrated at the partner site"
+    ]
+  },
+  {
+    "dates": "Jun 2017 – Dec 2018",
+    "title": "Researcher",
+    "company": "Innovation and Advanced Manufacturing Research Group, KMUTT · Bangkok",
+    "points": [
+      "Led a three-person team building a vision-guided 3-axis machine that removes surface-mount devices (SMD) from circuit boards; responsible for mechanical and electrical systems"
+    ]
+  },
+  {
+    "dates": "Apr 2017 – Jan 2018",
+    "title": "Design Engineer",
+    "company": "Chusilp Group Trading Co., Ltd. (automobile accessory factory) · Bangkok",
+    "points": [
+      "Designed and assembled jigs and fixtures",
+      "Programmed and taught FANUC industrial robot arms"
+    ]
+  }
+]

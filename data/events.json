@@ -1,0 +1,93 @@
+[
+  {
+    "title": "IROS 2025, IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "date": "19 – 25 Oct 2025",
+    "place": "Hangzhou, China",
+    "note": "Conference paper and poster presentation.",
+    "photos": ["images/events/2025-iros-2.jpg", "images/events/2025-iros-1.jpg", "images/events/2025-iros-3.jpg", "images/events/2025-iros-4.jpg"]
+  },
+  {
+    "title": "AMAM / LokoAssist 2025",
+    "date": "7 – 11 Jul 2025",
+    "place": "TU Darmstadt, Germany",
+    "note": "International symposium on adaptive motion of animals and machines.",
+    "photos": ["images/events/2025-amam-5.jpg", "images/events/2025-amam-1.jpg", "images/events/2025-amam-2.jpg", "images/events/2025-amam-3.jpg", "images/events/2025-amam-4.jpg", "images/events/2025-amam-6.jpg"]
+  },
+  {
+    "title": "IST Seminar Series on Physical AI and Robotics",
+    "date": "20 – 21 Feb 2025",
+    "place": "VISTEC, Thailand",
+    "note": "Seminar series with guests from Kookmin University, South Korea.",
+    "photos": ["images/events/2025-ist-1.jpg", "images/events/2025-ist-2.jpg"]
+  },
+  {
+    "title": "Visit to Chiang Mai University: exploring nature-inspired innovation",
+    "date": "1 Feb 2025",
+    "place": "Chiang Mai, Thailand",
+    "note": "",
+    "photos": ["images/events/2025-cmu-1.jpg", "images/events/2025-cmu-2.jpg", "images/events/2025-cmu-3.jpg", "images/events/2025-cmu-4.jpg", "images/events/2025-cmu-5.jpg"]
+  },
+  {
+    "title": "Research exchange, Agile Systems Lab (Prof. Simon Sponberg)",
+    "date": "May – Dec 2024",
+    "place": "Georgia Institute of Technology, Atlanta, USA",
+    "note": "Visiting Ph.D. student working on control of robot walking.",
+    "photos": ["images/events/2024-gatech-2.jpg", "images/events/2024-gatech-1.jpg"]
+  },
+  {
+    "title": "SCIoI Summer School: Embodied Intelligence, Perception and Learning in Nature and Robotics",
+    "date": "20 – 26 Aug 2023",
+    "place": "Technische Universität Berlin, Germany",
+    "note": "",
+    "photos": ["images/events/2023-berlin-1.jpg", "images/events/2023-berlin-4.jpg", "images/events/2023-berlin-2.jpg", "images/events/2023-berlin-3.jpg", "images/events/2023-berlin-5.jpg", "images/events/2023-berlin-6.jpg"]
+  },
+  {
+    "title": "Research visit, Functional Morphology and Biomechanics group (Prof. Stanislav Gorb)",
+    "date": "14 – 18 Aug 2023",
+    "place": "Kiel University, Germany",
+    "note": "Smart materials and surfaces for robotics.",
+    "photos": ["images/events/2023-kiel-1.jpg", "images/events/2023-kiel-2.jpg", "images/events/2023-kiel-3.jpg", "images/events/2023-kiel-4.jpg"]
+  },
+  {
+    "title": "AMAM 2023, 11th International Symposium on Adaptive Motion of Animals and Machines",
+    "date": "6 – 9 Jun 2023",
+    "place": "",
+    "note": "Poster presentation.",
+    "photos": ["images/events/2023-amam-3.jpg", "images/events/2023-amam-4.jpg", "images/events/2023-amam-5.jpg", "images/events/2023-amam-1.jpg", "images/events/2023-amam-2.jpg"]
+  },
+  {
+    "title": "RoboSoft 2023, 6th IEEE-RAS International Conference on Soft Robotics",
+    "date": "3 – 7 Apr 2023",
+    "place": "Singapore",
+    "note": "Oral presentation, plus a poster in the workshop on Functional Adaptiveness in Soft Sensors and Sensing Technology.",
+    "photos": ["images/events/2023-robosoft-3.jpg", "images/events/2023-robosoft-2.jpg", "images/events/2023-robosoft-1.jpg", "images/events/2023-robosoft-4.jpg", "images/events/2023-robosoft-5.jpg", "images/events/2023-robosoft-6.jpg", "images/events/2023-robosoft-7.jpg"]
+  },
+  {
+    "title": "CLAWAR 2022, International Conference on Climbing and Walking Robots",
+    "date": "12 – 14 Sep 2022",
+    "place": "",
+    "note": "Paper presentation.",
+    "photos": ["images/events/2022-clawar-4.jpg", "images/events/2022-clawar-3.jpg", "images/events/2022-clawar-1.jpg", "images/events/2022-clawar-2.jpg"]
+  },
+  {
+    "title": "Research visit to Prof. Gorb's group",
+    "date": "Sep 2022",
+    "place": "Kiel University, Germany",
+    "note": "",
+    "photos": ["images/events/2022-kiel-4.jpg", "images/events/2022-kiel-2.jpg", "images/events/2022-kiel-3.jpg", "images/events/2022-kiel-1.jpg"]
+  },
+  {
+    "title": "Visiting Ph.D. student, SDU Biorobotics and Soft Robotics labs",
+    "date": "May – Sep 2022",
+    "place": "University of Southern Denmark, Odense",
+    "note": "Learning control for a climbing robot.",
+    "photos": ["images/events/2022-sdu-1.jpg", "images/events/2022-sdu-3.jpg", "images/events/2022-sdu-2.jpg"]
+  },
+  {
+    "title": "KVIS-VISTEC AI Academy Camp",
+    "date": "14 – 15 Mar 2022",
+    "place": "Thailand",
+    "note": "",
+    "photos": ["images/events/2022-kvis-1.jpg"]
+  }
+]

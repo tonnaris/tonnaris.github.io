@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naris Asawalertsak</title>
+<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn TO-Can to fiber optical alignment diagram and white content sections, like an academic homepage or online CV.">
+<meta name="description" content="Naris Asawalertsak, Ph.D. Process engineer (NPI) in precision assembly, laser test and robotics. Experience, skills, publications, awards and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--panel:light-dark(#f3f5fa,#0d1a3d);--ink:light-dark(#141a2b,#e8ecf6);--mute:light-dark(#4f5873,#a3adc8);--band:#0b1f4b;--acc:light-dark(#c40e52,#ff4f8f);--line:light-dark(#dde2ee,#1d2c55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+a{color:var(--acc)}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid #1d3570}
+nav .wrap{display:flex;gap:4px;align-items:center;overflow-x:auto;padding-block:6px}
+nav b{color:#fff;font-family:"Red Hat Display";margin-right:auto;white-space:nowrap;padding-right:16px}
+nav a{color:#c9d4f2;text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{background:#1a3372;color:#fff;outline:none}
+header{background:var(--band);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:56px 64px}
+header h1{font-size:clamp(36px,6vw,56px)}
+.role{font-size:20px;color:#ffd1e2;margin:12px 0 18px;font-weight:500}
+header p{color:#d6def3;max-width:60ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff}
+.btn.p{background:#e0115f;border-color:#e0115f}
+.btn:focus-visible{outline:3px solid #ffd1e2;outline-offset:2px}
+.robot{width:100%;height:auto}
+.pulse{animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.facts div{background:var(--bg);padding:22px 20px}
+.facts strong{display:block;font:700 34px/1 "Red Hat Display";color:var(--acc)}
+.facts span{color:var(--mute);font-size:15px}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:var(--panel)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:28px}
+.tl{display:grid;gap:22px}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding-left:0}
+.when{color:var(--mute);font-size:15px;padding-top:3px}
+.job h3{font-size:20px}
+.org{font-weight:500;margin:2px 0 6px}
+.job p{margin:0;color:var(--mute)}
+.job ul.plain li{margin:4px 0}
+.job.now h3::after{content:"Current";font:700 12px "Red Hat Text";background:var(--acc);color:#fff;border-radius:99px;padding:3px 9px;margin-left:10px;vertical-align:middle}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+section:nth-of-type(odd) .card{background:var(--panel)}
+.card h3{font-size:19px;margin-bottom:4px}
+.card .when{margin-bottom:8px}
+.pubs{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.pubs li{display:grid;grid-template-columns:60px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.pubs .y{font:700 20px "Red Hat Display";color:var(--acc)}
+.pubs .t{font-weight:700}
+.pubs .v{color:var(--mute);font-size:15px}
+h3.sub{font-size:22px;margin:32px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips span{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:6px 12px;font-size:15px}
+.evg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.ev{all:unset;cursor:pointer;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ev:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ev:hover img{transform:scale(1.04)}
+.ev img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s;background:var(--panel)}
+.evd{color:var(--acc);font-size:14px;font-weight:700;padding:14px 16px 0}
+.evt{font:700 17px/1.3 "Red Hat Display",sans-serif;padding:4px 16px 4px}
+.evn{color:var(--mute);font-size:14px;padding:0 16px 16px;margin-top:auto}
+dialog{border:0;border-radius:16px;padding:0;width:min(960px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(5 10 25/.8)}
+.dh{display:flex;gap:12px;justify-content:space-between;padding:18px 20px}
+.dh h3{font-size:20px}.dh p{margin:4px 0 0;color:var(--mute)}
+.dh button,.dn button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;cursor:pointer;padding:0 16px}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#000}
+.strip img{flex:0 0 100%;width:100%;height:min(66vh,620px);object-fit:contain;scroll-snap-align:center}
+.dn{display:flex;justify-content:center;gap:12px;padding:14px}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{margin:6px 0}
+.contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.contact .card span{display:block;color:var(--mute);font-size:14px}
+.contact .card a,.contact .card b{overflow-wrap:anywhere;font-weight:700}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+@media(max-width:860px){header .wrap{grid-template-columns:1fr;padding-block:36px 40px}.facts,.contact{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:4px}}
+@media(max-width:600px){nav b{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Naris Asawalertsak</b><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div></nav>
+
+<header><div class="wrap">
+<div>
+<h1>Naris Asawalertsak, Ph.D.</h1>
+<div class="role">Process Engineer (NPI) · Precision assembly, laser test and automation</div>
+<p>NPI process engineer who takes laser modules from trial builds toward production, with hands-on eutectic die bonding, external optical alignment (TO-Can to lens barrel and fiber) on motion stages, laser die IV testing, and jig and fixture design. I use DOE, SPC, Gage R&amp;R and Cpk to qualify and control processes. I also bring automation skills (FANUC robot teaching, PLC, machine vision), project leadership of a 10-person robotics team, and a Ph.D. in robotics from VISTEC (2025).</p>
+<div class="btns"><a class="btn p" href="resume.pdf">Download resume (PDF)</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<svg class="robot" viewBox="0 0 520 300" role="img" aria-label="Diagram of external optical alignment: a TO-Can laser shines through a lens barrel into a fiber held on an XYZ motion stage, with power meter feedback">
+<g font-family="Red Hat Text,sans-serif" font-size="13" fill="#d6def3">
+<rect x="10" y="226" width="500" height="12" rx="3" fill="#1a3372"/>
+<g stroke="#c9d4f2" stroke-width="3"><line x1="12" y1="138" x2="40" y2="138"/><line x1="12" y1="155" x2="40" y2="155"/><line x1="12" y1="172" x2="40" y2="172"/></g>
+<rect x="40" y="112" width="12" height="86" rx="2" fill="#c9d4f2"/>
+<rect x="52" y="124" width="58" height="62" rx="6" fill="#8fa3d9"/>
+<rect x="106" y="142" width="6" height="26" rx="2" fill="#bfe6ff"/>
+<rect x="62" y="149" width="14" height="12" rx="2" fill="#e0115f"/>
+<text x="76" y="104" text-anchor="middle">TO-Can</text>
+<path d="M112 155 L178 136 L178 174 Z" fill="#ff5c99" opacity=".35"/>
+<rect x="178" y="116" width="108" height="78" rx="8" fill="#3a5299"/>
+<rect x="178" y="116" width="108" height="10" rx="4" fill="#4a64ad"/><rect x="178" y="184" width="108" height="10" rx="4" fill="#4a64ad"/>
+<ellipse cx="232" cy="155" rx="11" ry="28" fill="#c9d4f2" opacity=".95"/>
+<path d="M243 140 L286 150 L286 160 L243 170 Z" fill="#ff5c99" opacity=".45"/>
+<text x="232" y="104" text-anchor="middle">lens barrel</text>
+<path d="M286 150 L348 154 L348 156 L286 160 Z" fill="#ff5c99" opacity=".7"/>
+<rect x="348" y="146" width="56" height="18" rx="4" fill="#fff"/>
+<path d="M404 155 C440 155 450 150 470 150" stroke="#fff" stroke-width="3" fill="none"/>
+<text x="376" y="136" text-anchor="middle">fiber</text>
+<rect x="336" y="186" width="96" height="40" rx="5" fill="#3a5299"/><text x="384" y="211" text-anchor="middle">XYZ stage</text>
+<g stroke="#ffd1e2" stroke-width="2" fill="none"><path d="M376 186 v-14"/><path d="M440 206 h22 M454 199 l8 7 -8 7"/><path d="M336 206 h-18 M326 199 l-8 7 8 7"/></g>
+<path class="pulse" d="M470 150 C505 150 505 60 455 60 L410 60" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<rect x="326" y="36" width="84" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="368" y="56" text-anchor="middle" font-size="12">power meter</text><text x="368" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#ff8fb8">peak dBm</text>
+<text x="10" y="266" font-size="14">External optical alignment: TO-Can to lens barrel to fiber,</text>
+<text x="10" y="286" font-size="14">scanned on an XYZ stage and locked at peak power</text>
+</g>
+</svg>
+</div></header>
+
+<div class="facts wrap" style="padding:0;max-width:none">
+<div><strong>NPI</strong><span>laser module process engineer since Apr 2026</span></div>
+<div><strong>~10</strong><span>person cross-functional team led (HERO2.1)</span></div>
+<div><strong>TRL 7</strong><span>inspection robot delivered with an oil and gas partner</span></div>
+<div><strong>Ph.D.</strong><span>robotics and control, VISTEC 2025</span></div>
+</div>
+
+<section id="skills"><div class="wrap">
+<h2>Core skills</h2>
+<div class="grid2" id="sk"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Engineering experience</h2>
+<div class="tl" id="jobs"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="grid2" id="edu"></div>
+</div></section>
+
+<section id="research"><div class="wrap">
+<h2>Research background</h2>
+<div class="tl" id="res"></div>
+<details style="margin-top:32px"><summary style="cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center">Publications: 4 journal articles, 10 conference papers, 1 Thai petty patent filing</summary>
+<p style="color:var(--mute)">Selected papers below; full list on <a href="https://scholar.google.com/citations?user=u1dj8UsAAAAJ">Google Scholar</a>.</p>
+<h3 class="sub">Journal articles</h3><ul class="pubs" id="jr"></ul>
+<h3 class="sub">Selected conference papers</h3><ul class="pubs" id="cf"></ul>
+<h3 class="sub">Patent</h3><ul class="pubs" id="pt"></ul>
+</details>
+</div></section>
+
+<section id="events"><div class="wrap">
+<h2>International events and visits</h2>
+<p style="margin-top:-12px;color:var(--mute)">Conferences, research exchanges and workshops. Tap an event to see its photos.</p>
+<div class="evg" id="evs"></div>
+</div></section>
+<dialog id="dlg"><div class="dh"><div><h3 id="dlgh"></h3><p id="dlgm"></p></div><button id="close" aria-label="Close">✕</button></div>
+<div class="strip" id="strip"></div>
+<div class="dn"><button id="prev">Previous</button><button id="next">Next</button></div></dialog>
+
+<section id="awards"><div class="wrap">
+<h2>Awards and activities</h2>
+<div class="grid2">
+<div class="card"><h3>Awards</h3><ul class="plain" id="aw"></ul></div>
+<div class="card"><h3>Activities and grants</h3><ul class="plain" id="sc"></ul></div>
+</div>
+<h3 class="sub">Training</h3>
+<ul class="plain" id="tr" style="columns:2 320px;column-gap:40px"></ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<div class="contact">
+<div class="card"><span>Email</span><a href="mailto:tonnaris@gmail.com">tonnaris@gmail.com</a></div>
+<div class="card"><span>Phone</span><a href="tel:+66891254729">+66 89 125 4729</a></div>
+<div class="card"><span>LinkedIn</span><a href="https://www.linkedin.com/in/naris-asawalertsak-b5a822142">naris-asawalertsak</a></div>
+<div class="card"><span>Google Scholar</span><a href="https://scholar.google.com/citations?user=u1dj8UsAAAAJ">Publications profile</a></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Naris Asawalertsak · Nonthaburi, Thailand</div></footer>
+
+<script>
+{
+const job=j=>`<div class="job${j[4]?" now":""}"><div class="when">${j[0]}</div><div><h3>${j[1]}</h3><div class="org">${j[2]}</div>${j[3].length?`<ul class="plain" style="color:var(--mute)">${j[3].map(x=>`<li>${x}</li>`).join("")}</ul>`:""}</div></div>`;
+const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const load=u=>fetch(u).then(r=>r.json());
+load("data/experience.json").then(d=>{document.getElementById("jobs").innerHTML=d.map(j=>job([esc(j.dates),esc(j.title),esc(j.company),(j.points||[]).map(esc),j.current])).join("")}).catch(()=>{document.getElementById("jobs").textContent="Could not load data/experience.json. Check it for a missing comma or quote."});
+const evs=document.getElementById("evs"),dlg=document.getElementById("dlg");let cur=[];
+load("data/events.json").then(d=>{cur=d;evs.innerHTML=d.map((e,i)=>`<button class="ev" data-i="${i}"><img src="${esc(e.photos?.[0])}" alt="" loading="lazy"><span class="evd">${esc(e.date)}${e.place?" · "+esc(e.place):""}</span><span class="evt">${esc(e.title)}</span><span class="evn">${(e.photos||[]).length} photo${(e.photos||[]).length==1?"":"s"}</span></button>`).join("")}).catch(()=>{evs.textContent="Could not load data/events.json. Check it for a missing comma or quote."});
+evs.addEventListener("click",ev=>{const b=ev.target.closest(".ev");if(!b)return;const e=cur[b.dataset.i];
+document.getElementById("dlgh").textContent=e.title;document.getElementById("dlgm").textContent=[e.date,e.place,e.note].filter(Boolean).join(" · ");
+document.getElementById("strip").innerHTML=(e.photos||[]).map(p=>`<img src="${esc(p)}" alt="Photo from ${esc(e.title)}">`).join("");
+dlg.showModal();document.getElementById("strip").scrollTo(0,0)});
+const mv=d=>{const st=document.getElementById("strip");st.scrollBy({left:d*st.clientWidth,behavior:"smooth"})};
+document.getElementById("prev").onclick=()=>mv(-1);document.getElementById("next").onclick=()=>mv(1);
+document.getElementById("close").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key=="ArrowLeft")mv(-1);if(e.key=="ArrowRight")mv(1)});
+document.getElementById("res").innerHTML=[
+["2019 – 2025","Ph.D. Research","Bio-inspired Robotics and Neural Engineering Lab, VISTEC",["Adaptive neural control: developed soft robot controllers that learn online and use laser and flex sensor data to detect abnormal states","Friction: tested how surface texture, drive frequency and substrate affect robot motion","Materials: compared silicone and iron powder mixtures for friction and adhesion (co-author)","Magnetics: built a small robot with electromagnetic legs that crawls on metal surfaces"]],
+["May – Dec 2024","Visiting Ph.D. Student","Georgia Institute of Technology, USA",["Control of robot walking"]],
+["Aug 2023","Visiting Ph.D. Student","Kiel University, Germany",["Smart materials and surfaces for robotics"]],
+["May – Sep 2022","Visiting Ph.D. Student","University of Southern Denmark",["Learning control for a climbing robot"]],
+["Aug 2018 – Nov 2019","Researcher","National Electronics and Computer Technology Center (NECTEC), Thailand",["Combined ultra-wideband, IMU and encoder data to locate robots indoors, cutting position error from more than 1 m to centimeter level when walls block the signal"]],
+["Jan – Apr 2019","Teaching Assistant","Manufacturing and Automation, KMUTT",[]],
+["Jun – Jul 2018","Intern","Kanazawa University, Japan",["Compared four machine learning models to improve an optical bone density device; the best reached 89% accuracy on 661 data points"]]].map(job).join("");
+
+const edu=[
+["2019 – 2025","Ph.D., Information Science and Technology","Vidyasirimedhi Institute of Science and Technology (VISTEC) · Rayong","GPA 3.63 / 4.00 · Degree conferred 29 May 2025 · Full scholarship"],
+["2015 – 2019","B.Eng., Robotics and Automation Engineering","King Mongkut's University of Technology Thonburi (KMUTT) · Bangkok","GPA 3.28 / 4.00 · Second Class Honors"]];
+document.getElementById("edu").innerHTML=edu.map(e=>`<div class="card"><div class="when">${e[0]}</div><h3>${e[1]}</h3><div class="org">${e[2]}</div><p style="margin:0;color:var(--mute)">${e[3]}</p></div>`).join("");
+
+const pub=(y,t,v,d)=>`<li><div class="y">${y}</div><div><div class="t">${d?`<a href="https://doi.org/${d}">${t}</a>`:t}</div><div class="v">${v}</div></div></li>`;
+document.getElementById("jr").innerHTML=[
+[2025,"Adaptive Neural Control With Online Learning and Short-Term Memory for Adaptive Soft Crawling Robots","N. Asawalertsak, P. Manoonpong · IEEE Robotics and Automation Letters","10.1109/LRA.2025.3551555"],
+[2023,"Insect Tarsus-Inspired Compliant Robotic Gripper With Soft Adhesive Pads for Versatile and Stable Object Grasping","P. Phodapol, A. Harnkhamen, N. Asawalertsak, S. N. Gorb, P. Manoonpong · IEEE Robotics and Automation Letters, 8(5)","10.1109/LRA.2023.3251186"],
+[2022,"Frictional Anisotropic Locomotion and Adaptive Neural Control for a Soft Crawling Robot","N. Asawalertsak et al. · Soft Robotics","10.1089/soro.2022.0004"],
+[2021,"Fin Ray Crossbeam Angles for Efficient Foot Design for Energy-Efficient Robot Locomotion","P. Manoonpong, H. Rajabi, J. C. Larsen, S. S. Raoufi, N. Asawalertsak et al. · Advanced Intelligent Systems","10.1002/aisy.202100133"]].map(p=>pub(...p)).join("");
+document.getElementById("cf").innerHTML=[
+[2025,"Performance consequences of information-based centralization arising from neural and mechanical coupling in a walking robot","N. Asawalertsak, S. Sponberg, P. Manoonpong et al. · IEEE/RSJ IROS 2025",""],
+[2024,"S-BUN: Soft Bifunctional Utility Module for Robot Sensing and Signaling","N. Asawalertsak et al. · IEEE/RSJ IROS 2024","10.1109/IROS58592.2024.10801310"],
+[2023,"Biomorf: A soft robotic skin to increase biomorphism and enable nonverbal communication","N. Asawalertsak et al. · IEEE RO-MAN 2023","10.1109/RO-MAN57019.2023.10309420"],
+[2023,"A small soft-bodied crawling robot with electromagnetic legs and neural control for locomotion on various metal terrains","N. Asawalertsak, P. Manoonpong et al. · IEEE RoboSoft 2023",""],
+[2023,"Exploiting Friction Anisotropy for Soft Robot Locomotion","N. Asawalertsak, S. N. Gorb, A. Kovalev, J. Jørgensen, P. Manoonpong · CLAWAR 2022, Springer","10.1007/978-3-031-15226-9_10"],
+[2021,"VENOM: Versatile, Adhesive, and Soft Material for Various Surface Adhesion","N. Asawalertsak et al. · IEEE RoboSoft 2021","10.1109/RoboSoft51838.2021.9479242"]].map(p=>pub(...p)).join("");
+document.getElementById("pt").innerHTML=pub(2021,"Robot Foot Assembly Set","P. Manoonpong, N. Asawalertsak et al. · Thai petty patent filing no. 2103002850","");
+
+const li=a=>a.map(x=>`<li>${x}</li>`).join("");
+document.getElementById("aw").innerHTML=li(["<b>2025</b> · SICE International Young Authors Award (team award, MC-PIG paper), SII 2025, Munich, Germany","<b>2017</b> · ITCi Award, MTEC","<b>2017</b> · Semi-finalist, 17th Thailand Innovation Awards","<b>2017</b> · Second Prize, 4th Delta Advanced Automation Contest, Wujiang, China (SMD machine)"]);
+document.getElementById("sc").innerHTML=li(["<b>2026</b> · Registration Chair, 2nd International Symposium on Physical AI and Robotics, Bangkok","<b>2023, 2024, 2026</b> · Station Lead, KVIS AI Camp: built hands-on mechanical intelligence and robotics stations","<b>2019 – 2025</b> · VISTEC full Ph.D. scholarship","<b>2018</b> · YSTP research grant, National Science and Technology Development Agency","<b>2017</b> · FIBO Scholarship"]);
+document.getElementById("tr").innerHTML=li(["Oct 2026 · Photonics Introduction 1 (online), Chulalongkorn University","Oct 2026 · Semiconductor Fabrication Training Using Virtual Platform, Kumwell Corporation","Jun 2026 · Semiconductor Devices: Theory &amp; Hands-on Characterization Workshop, Chulalongkorn University","Apr 2026 · Visual Testing (VT) Level II, Rajchapleuk Engineering","Feb – Mar 2026 · Magnetic Particle Testing (MT) Level II, Rajchapleuk Engineering","Sep 2020 · SOLIDWORKS Certificate Advanced","Aug 2017 · Autodesk Fusion 360","Feb 2017 · Industrial Automation with Machine Vision, KMUTNB","2015 – 2017 · Delta Industrial Automation Training and Delta PLC Camp"]);
+
+const sk=[["Process and NPI",["Eutectic die bonding","TOSA active alignment","External optical alignment (TO-Can to lens barrel / fiber)","DOE","SPC","Gage R&amp;R","Cpk","Jig and fixture design"]],["Test and analysis",["Laser die IV testing","Friction and adhesion testing","Test planning","VT and MT (Level II training)"]],["Automation",["Machine vision","Motion stage control","FANUC robot teaching","PLC","ROS 2","Arduino","Raspberry Pi"]],["Data and AI",["Python","C++","MATLAB","TensorFlow","Keras","Machine learning","Computer vision","LLM"]],["Design and office",["SolidWorks (Certified)","Onshape","Fusion 360","3D printing","Excel","PowerPoint"]],["Languages",["Thai (native)","English · TU-GET 700 (2026)","English · IELTS 6.0 (2024)"]]];
+document.getElementById("sk").innerHTML=sk.map(s=>`<div class="card"><h3>${s[0]}</h3><div class="chips">${s[1].map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+}
+</script>
+</body>
+</html>
