@@ -22,6 +22,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px sol
 nav .wrap{display:flex;gap:4px;align-items:center;overflow-x:auto;padding-block:6px}
 nav b{color:#fff;font-family:"Red Hat Display";margin-right:auto;white-space:nowrap;padding-right:16px}
 nav a{color:#c9d4f2;text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
+nav a{flex:none}
 nav a:hover,nav a:focus-visible{background:#1a3372;color:#fff;outline:none}
 header{background:var(--band);color:#fff}
 header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:56px 64px}
@@ -104,7 +105,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 .slides{margin-top:28px}
 .slides iframe{width:100%;height:min(80vh,720px);border:1px solid var(--line);border-radius:12px;background:#fff}
 .slides img{width:100%;border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
-.demo{width:100%;height:min(78vh,680px);border:1px solid var(--line);border-radius:12px;background:#180d24}
+.demo{width:100%;height:min(78vh,680px);min-height:620px;border:1px solid var(--line);border-radius:12px;background:#180d24}
 .dbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#2f6fb8;color:#fff!important;font-weight:700;text-decoration:none}
 .empty{color:var(--mute);border:1px dashed var(--line);border-radius:12px;padding:16px}
 </style>

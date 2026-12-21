@@ -33,6 +33,8 @@ header p{color:#d6def3;max-width:60ch;margin:0 0 24px}
 .btn.p{background:#2f6fb8;border-color:#2f6fb8}
 .btn:focus-visible{outline:3px solid #cfe0f5;outline-offset:2px}
 .robot{width:100%;height:auto;max-height:460px}
+.robot.mb{display:none}
+@media(max-width:860px){.robot.dk{display:none}.robot.mb{display:block}.robot.mb+.robot.mb{margin-top:12px}}
 .pulse{animation:flow 1.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-22}}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
@@ -86,11 +88,14 @@ ul.plain li{margin:6px 0}
 .contact .card a,.contact .card b{overflow-wrap:anywhere;font-weight:700}
 footer{padding:28px 0;color:var(--mute);font-size:14px}
 @media(max-width:860px){header .wrap{grid-template-columns:1fr;padding-block:36px 40px}.facts,.contact{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:4px}}
-@media(max-width:600px){nav b{display:none}}
+nav a{flex:none}
+#links{display:flex;gap:4px;flex-wrap:wrap}
+#menu{display:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #3a5299;background:#1a3372;color:#fff;font:700 15px "Red Hat Text",sans-serif;cursor:pointer}
+@media(max-width:860px){nav .wrap{flex-wrap:wrap;overflow:visible}#menu{display:block}nav b{display:block}#links{display:none;width:100%;flex-direction:column;padding:6px 0 10px}nav.open #links{display:flex}#links a{padding:12px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Naris Asawalertsak</b><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a><a href="knowledge.html">Knowledge</a></div></nav>
+<nav><div class="wrap"><b>Naris Asawalertsak</b><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><span id="links"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a><a href="knowledge.html">Knowledge</a></span></div></nav>
 
 <header><div class="wrap">
 <div>
@@ -99,7 +104,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <p>NPI process engineer who takes laser modules from trial builds toward production, with hands-on eutectic die bonding, external optical alignment (TO-Can to lens barrel) on motion stages, laser die IV testing, and jig and fixture design. I use DOE, SPC, Gage R&amp;R and Cpk to qualify and control processes. I also bring automation skills (FANUC robot teaching, PLC, machine vision), project leadership of a 10-person robotics team, and a Ph.D. in robotics from VISTEC (2025).</p>
 <div class="btns"><a class="btn p" href="resume.pdf">Download resume (PDF)</a><a class="btn" href="#contact">Contact me</a></div>
 </div>
-<svg class="robot" viewBox="0 0 640 370" role="img" aria-label="Active alignment diagram: a TO-Can on an XYZ stage is moved under a fixed lens barrel; a fiber plugged into the barrel carries the light to a power meter. Power meter feedback drives a peak search, then the center of the spot area is found.">
+<svg class="robot dk" viewBox="0 0 640 370" role="img" aria-label="Active alignment diagram: a TO-Can on an XYZ stage is moved under a fixed lens barrel; a fiber plugged into the barrel carries the light to a power meter. Power meter feedback drives a peak search, then the center of the spot area is found.">
 <g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3">
 <path class="pulse" d="M200 92 V30 C200 14 214 10 236 10 H300 C320 10 330 18 330 30" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
 <rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#9cc7f5">peak dBm</text>
@@ -139,6 +144,47 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <circle cx="558" cy="274" r="3" fill="#d9483b"/>
 <text x="460" y="342" font-size="11">dots: spot edges at power threshold</text><text x="460" y="355" font-size="11"><tspan fill="#ff7a6b">red: peak</tspan> · cross: spot center</text>
 </g>
+</svg><svg class="robot mb" viewBox="0 0 440 370" role="img" aria-label="Active alignment diagram: a TO-Can on an XYZ stage is moved under a fixed lens barrel; a fiber plugged into the barrel carries the light to a power meter. Power meter feedback drives a peak search, then the center of the spot area is found.">
+<g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3">
+<path class="pulse" d="M200 92 V30 C200 14 214 10 236 10 H300 C320 10 330 18 330 30" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#9cc7f5">peak dBm</text>
+<rect x="191" y="92" width="18" height="50" rx="4" fill="#fff"/>
+<text x="226" y="112">fiber, plugged into barrel</text><text x="226" y="128" font-size="12" fill="#9cc7f5">(measures coupled power)</text>
+<rect x="156" y="142" width="88" height="80" rx="8" fill="#3a5299"/>
+<rect x="156" y="142" width="10" height="80" rx="4" fill="#4a64ad"/><rect x="234" y="142" width="10" height="80" rx="4" fill="#4a64ad"/>
+<path d="M176 182 L224 182" stroke="#7fb2ec" stroke-width="0"/>
+<ellipse cx="200" cy="182" rx="30" ry="11" fill="#c9d4f2" opacity=".95"/>
+<text x="258" y="187">lens barrel (fixed)</text>
+<path d="M200 250 L178 222 L222 222 Z" fill="#7fb2ec" opacity=".4"/>
+<rect x="188" y="246" width="24" height="6" rx="2" fill="#bfe6ff"/>
+<rect x="172" y="252" width="56" height="46" rx="6" fill="#8fa3d9"/>
+<rect x="194" y="262" width="12" height="14" rx="2" fill="#d9483b"/>
+<rect x="160" y="298" width="80" height="10" rx="2" fill="#c9d4f2"/>
+<g stroke="#c9d4f2" stroke-width="3"><line x1="184" y1="308" x2="184" y2="326"/><line x1="200" y1="308" x2="200" y2="326"/><line x1="216" y1="308" x2="216" y2="326"/></g>
+<rect x="126" y="326" width="148" height="34" rx="5" fill="#2f6fb8"/><text x="200" y="348" text-anchor="middle" fill="#fff" font-weight="700">XYZ stage</text>
+<g stroke="#cfe0f5" stroke-width="2" fill="none"><path d="M164 275 h-30 M142 268 l-8 7 8 7"/><path d="M236 275 h30 M258 268 l8 7 -8 7"/><path d="M118 300 v-26 M111 282 l7 -8 7 8"/></g>
+<text x="258" y="262" font-weight="700" fill="#fff">TO-Can (moves)</text>
+<path d="M402 53 H424 V343 H274" stroke="#7fb2ec" stroke-width="2" fill="none" stroke-dasharray="3 5"/>
+<path d="M282 337 l-8 6 8 6" stroke="#7fb2ec" stroke-width="2" fill="none"/>
+<text x="0" y="0" font-size="12" fill="#9cc7f5" transform="translate(438 230) rotate(-90)">power feedback</text>
+</g>
+</svg><svg class="robot mb" viewBox="446 14 386 168" role="img" aria-label="Step 1: find the peak of power vs position. Step 2: center on the spot area between the edges."><g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3"><rect x="448" y="14" width="186" height="168" rx="10" fill="#102a5e" stroke="#1d3570"/>
+<text x="460" y="36" font-weight="700" fill="#fff">1. Find the peak</text>
+<line x1="462" y1="150" x2="622" y2="150" stroke="#4a64ad"/><line x1="462" y1="150" x2="462" y2="50" stroke="#4a64ad"/>
+<path d="M462.0,150.0 L466.0,150.0 L470.0,150.0 L474.0,150.0 L478.0,150.0 L482.0,150.0 L486.0,149.9 L490.0,149.9 L494.0,149.7 L498.0,149.5 L502.0,149.0 L506.0,148.3 L510.0,147.0 L514.0,144.9 L518.0,141.9 L522.0,137.6 L526.0,131.7 L530.0,124.1 L534.0,114.9 L538.0,104.4 L542.0,93.1 L546.0,81.9 L550.0,71.9 L554.0,64.0 L558.0,59.2 L562.0,58.1 L566.0,60.7 L570.0,66.8 L574.0,75.7 L578.0,86.3 L582.0,97.6 L586.0,108.7 L590.0,118.8 L594.0,127.3 L598.0,134.2 L602.0,139.5 L606.0,143.3 L610.0,145.9 L614.0,147.6 L618.0,148.6 L622.0,149.3" stroke="#7fb2ec" stroke-width="2" fill="none"/><circle cx="486.0" cy="149.9" r="3.5" fill="#cfe0f5"/><circle cx="510.0" cy="147.0" r="3.5" fill="#cfe0f5"/><circle cx="529.2" cy="125.7" r="3.5" fill="#cfe0f5"/><circle cx="545.2" cy="84.1" r="3.5" fill="#cfe0f5"/><circle cx="554.8" cy="62.8" r="3.5" fill="#cfe0f5"/><circle cx="561.2" cy="58.0" r="3.5" fill="#cfe0f5"/>
+<circle cx="561.2" cy="58" r="6" fill="none" stroke="#fff" stroke-width="2"/><text x="571.2" y="62" font-size="12" fill="#fff">peak</text>
+<text x="622" y="172" font-size="11" text-anchor="end">position</text><text x="466" y="62" font-size="11">power</text>
+<g transform="translate(194 -178)"><rect x="448" y="192" width="186" height="168" rx="10" fill="#102a5e" stroke="#1d3570"/>
+<text x="460" y="214" font-weight="700" fill="#fff">2. Center the spot</text>
+<ellipse cx="548" cy="280" rx="62" ry="50" fill="#7fb2ec" opacity=".18"/>
+<ellipse cx="552" cy="278" rx="44" ry="33" fill="#7fb2ec" opacity=".3"/>
+<ellipse cx="555" cy="276" rx="24" ry="19" fill="#9cc7f5" opacity=".55"/>
+<ellipse cx="548" cy="280" rx="52" ry="41" fill="none" stroke="#cfe0f5" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g fill="#fff"><circle cx="496" cy="280" r="3"/><circle cx="600" cy="280" r="3"/><circle cx="548" cy="239" r="3"/><circle cx="548" cy="321" r="3"/></g>
+<g stroke="#fff" stroke-width="2"><line x1="538" y1="280" x2="558" y2="280"/><line x1="548" y1="270" x2="548" y2="290"/></g>
+<circle cx="558" cy="274" r="3" fill="#d9483b"/>
+<text x="460" y="342" font-size="11">dots: spot edges at power threshold</text><text x="460" y="355" font-size="11"><tspan fill="#ff7a6b">red: peak</tspan> · cross: spot center</text>
+</g></g>
 </svg>
 </div></header>
 
@@ -209,6 +255,9 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <script>
 {
 const job=j=>`<div class="job${j[4]?" now":""}"><div class="when">${j[0]}</div><div><h3>${j[1]}</h3><div class="org">${j[2]}</div>${j[3].length?`<ul class="plain" style="color:var(--mute)">${j[3].map(x=>`<li>${x}</li>`).join("")}</ul>`:""}</div></div>`;
+const nav=document.querySelector("nav"),mb=document.getElementById("menu");
+mb.onclick=()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"Close":"Menu"};
+document.getElementById("links").addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.textContent="Menu"}});
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const load=u=>fetch(u).then(r=>r.json());
 load("data/experience.json").then(d=>{document.getElementById("jobs").innerHTML=d.map(j=>job([esc(j.dates),esc(j.title),esc(j.company),(j.points||[]).map(esc),j.current])).join("")}).catch(()=>{document.getElementById("jobs").textContent="Could not load data/experience.json. Check it for a missing comma or quote."});
