@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naris Asawalertsak</title>
-<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn vertical TO-Can to fiber optical alignment diagram and white content sections, like an academic homepage or online CV.">
+<meta name="claude:search" content="A one-page personal resume website for a robotics engineer and researcher. It shows a professional summary, engineering skills, work experience as a timeline, a photo gallery of international events, education, publications, awards, skills and contact links. Deep blue header band with a drawn TO-Can active alignment diagram with peak search and spot-center panels and white content sections, like an academic homepage or online CV.">
 <meta name="description" content="Naris Asawalertsak, Ph.D. Process engineer (NPI) in precision assembly, laser test and robotics. Experience, skills, publications, awards and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
@@ -32,7 +32,7 @@ header p{color:#d6def3;max-width:60ch;margin:0 0 24px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff}
 .btn.p{background:#2f6fb8;border-color:#2f6fb8}
 .btn:focus-visible{outline:3px solid #cfe0f5;outline-offset:2px}
-.robot{width:100%;height:auto;max-height:440px}
+.robot{width:100%;height:auto;max-height:460px}
 .pulse{animation:flow 1.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-22}}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
@@ -99,7 +99,7 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <p>NPI process engineer who takes laser modules from trial builds toward production, with hands-on eutectic die bonding, external optical alignment (TO-Can to lens barrel and fiber) on motion stages, laser die IV testing, and jig and fixture design. I use DOE, SPC, Gage R&amp;R and Cpk to qualify and control processes. I also bring automation skills (FANUC robot teaching, PLC, machine vision), project leadership of a 10-person robotics team, and a Ph.D. in robotics from VISTEC (2025).</p>
 <div class="btns"><a class="btn p" href="resume.pdf">Download resume (PDF)</a><a class="btn" href="#contact">Contact me</a></div>
 </div>
-<svg class="robot" viewBox="0 0 520 370" role="img" aria-label="Vertical diagram of external optical alignment: a TO-Can laser on an XYZ stage is moved under a fixed lens barrel and fiber, with power meter feedback">
+<svg class="robot" viewBox="0 0 640 370" role="img" aria-label="Active alignment diagram: a TO-Can on an XYZ stage is moved under a fixed lens barrel and fiber. Power meter feedback drives a peak search, then the center of the spot area is found.">
 <g font-family="Red Hat Text,sans-serif" font-size="14" fill="#d6def3">
 <path class="pulse" d="M200 52 V30 C200 14 214 10 236 10 H300 C320 10 330 18 330 30" stroke="#c9d4f2" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
 <rect x="300" y="30" width="100" height="46" rx="6" fill="#0b1f4b" stroke="#c9d4f2" stroke-width="2"/><text x="350" y="50" text-anchor="middle" font-size="12">power meter</text><text x="350" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#9cc7f5">peak dBm</text>
@@ -120,10 +120,25 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 <rect x="126" y="326" width="148" height="34" rx="5" fill="#2f6fb8"/><text x="200" y="348" text-anchor="middle" fill="#fff" font-weight="700">XYZ stage</text>
 <g stroke="#cfe0f5" stroke-width="2" fill="none"><path d="M164 275 h-30 M142 268 l-8 7 8 7"/><path d="M236 275 h30 M258 268 l8 7 -8 7"/><path d="M118 300 v-26 M111 282 l7 -8 7 8"/></g>
 <text x="258" y="262" font-weight="700" fill="#fff">TO-Can (moves)</text>
-<text x="292" y="300" font-size="13">External optical alignment:</text>
-<text x="292" y="318" font-size="13">the TO-Can is scanned in X, Y, Z</text>
-<text x="292" y="336" font-size="13">under the lens barrel and fiber,</text>
-<text x="292" y="354" font-size="13">then locked at peak power</text>
+<path d="M402 53 H424 V343 H274" stroke="#7fb2ec" stroke-width="2" fill="none" stroke-dasharray="3 5"/>
+<path d="M282 337 l-8 6 8 6" stroke="#7fb2ec" stroke-width="2" fill="none"/>
+<text x="0" y="0" font-size="12" fill="#9cc7f5" transform="translate(438 230) rotate(-90)">power feedback</text>
+<rect x="448" y="14" width="186" height="168" rx="10" fill="#102a5e" stroke="#1d3570"/>
+<text x="460" y="36" font-weight="700" fill="#fff">1. Find the peak</text>
+<line x1="462" y1="150" x2="622" y2="150" stroke="#4a64ad"/><line x1="462" y1="150" x2="462" y2="50" stroke="#4a64ad"/>
+<path d="M462.0,150.0 L466.0,150.0 L470.0,150.0 L474.0,150.0 L478.0,150.0 L482.0,150.0 L486.0,149.9 L490.0,149.9 L494.0,149.7 L498.0,149.5 L502.0,149.0 L506.0,148.3 L510.0,147.0 L514.0,144.9 L518.0,141.9 L522.0,137.6 L526.0,131.7 L530.0,124.1 L534.0,114.9 L538.0,104.4 L542.0,93.1 L546.0,81.9 L550.0,71.9 L554.0,64.0 L558.0,59.2 L562.0,58.1 L566.0,60.7 L570.0,66.8 L574.0,75.7 L578.0,86.3 L582.0,97.6 L586.0,108.7 L590.0,118.8 L594.0,127.3 L598.0,134.2 L602.0,139.5 L606.0,143.3 L610.0,145.9 L614.0,147.6 L618.0,148.6 L622.0,149.3" stroke="#7fb2ec" stroke-width="2" fill="none"/><circle cx="486.0" cy="149.9" r="3.5" fill="#cfe0f5"/><circle cx="510.0" cy="147.0" r="3.5" fill="#cfe0f5"/><circle cx="529.2" cy="125.7" r="3.5" fill="#cfe0f5"/><circle cx="545.2" cy="84.1" r="3.5" fill="#cfe0f5"/><circle cx="554.8" cy="62.8" r="3.5" fill="#cfe0f5"/><circle cx="561.2" cy="58.0" r="3.5" fill="#cfe0f5"/>
+<circle cx="561.2" cy="58" r="6" fill="none" stroke="#fff" stroke-width="2"/><text x="571.2" y="62" font-size="12" fill="#fff">peak</text>
+<text x="622" y="172" font-size="11" text-anchor="end">position</text><text x="466" y="62" font-size="11">power</text>
+<rect x="448" y="192" width="186" height="168" rx="10" fill="#102a5e" stroke="#1d3570"/>
+<text x="460" y="214" font-weight="700" fill="#fff">2. Center the spot</text>
+<ellipse cx="548" cy="280" rx="62" ry="50" fill="#7fb2ec" opacity=".18"/>
+<ellipse cx="552" cy="278" rx="44" ry="33" fill="#7fb2ec" opacity=".3"/>
+<ellipse cx="555" cy="276" rx="24" ry="19" fill="#9cc7f5" opacity=".55"/>
+<ellipse cx="548" cy="280" rx="52" ry="41" fill="none" stroke="#cfe0f5" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g fill="#fff"><circle cx="496" cy="280" r="3"/><circle cx="600" cy="280" r="3"/><circle cx="548" cy="239" r="3"/><circle cx="548" cy="321" r="3"/></g>
+<g stroke="#fff" stroke-width="2"><line x1="538" y1="280" x2="558" y2="280"/><line x1="548" y1="270" x2="548" y2="290"/></g>
+<circle cx="558" cy="274" r="3" fill="#d9483b"/>
+<text x="460" y="342" font-size="11">dots: spot edges at power threshold</text><text x="460" y="355" font-size="11"><tspan fill="#ff7a6b">red: peak</tspan> · cross: spot center</text>
 </g>
 </svg>
 </div></header>
