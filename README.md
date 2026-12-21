@@ -56,3 +56,48 @@ The page shows "Could not load data/…json" when a data file has a small typing
 ## Other sections
 
 Skills, education, research, awards and training are in `index.html`, near the bottom inside the `<script>` tag. Each line there is a plain list of text you can edit the same way.
+
+## Knowledge page: add a topic, notes or slides
+
+The Knowledge button opens `knowledge.html`. Its content is in `data/knowledge.json`. Groups hold topics, and each topic has notes and slides.
+
+**Add slides to a topic**
+
+1. In PowerPoint or Google Slides, export your slides as a PDF.
+2. On GitHub, open the `knowledge` folder, click **Add file > Upload files**, and upload the PDF, for example `gage-rr.pdf`.
+3. In `data/knowledge.json`, set that topic's `"pdf"` to `"knowledge/gage-rr.pdf"`.
+
+You can also show slides as pictures: upload PNG or JPG files and list them in `"images"`, for example `["knowledge/gage-rr-1.png", "knowledge/gage-rr-2.png"]`.
+
+**Add a new topic** by pasting this block inside a group's `"topics": [ ... ]` list:
+
+```json
+    {
+      "id": "cpk",
+      "title": "Process capability (Cpk)",
+      "date": "Jan 2027",
+      "summary": "One line on what the topic is.",
+      "notes": [
+        "A normal paragraph.",
+        "## A small heading",
+        "- A bullet point"
+      ],
+      "pdf": "knowledge/cpk.pdf",
+      "images": [],
+      "links": [{ "label": "Useful article", "url": "https://example.com" }]
+    },
+```
+
+`id` is a short name with no spaces. It becomes the topic's link, for example `tonnaris.github.io/knowledge.html#cpk`.
+
+**Add a new group** by pasting a block like this at the top level of the list:
+
+```json
+  {
+    "group": "Optics and photonics",
+    "about": "One line about this group.",
+    "topics": []
+  },
+```
+
+Note: the site is public, so anyone can read these notes and slides. Don't upload company-confidential training material.

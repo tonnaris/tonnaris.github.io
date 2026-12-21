@@ -1,0 +1,35 @@
+[
+  {
+    "group": "Quality and statistics",
+    "about": "Measurement, process capability and statistical tools for qualifying and controlling processes.",
+    "topics": [
+      {
+        "id": "gage-rr",
+        "title": "Gage R&R",
+        "date": "Dec 2026",
+        "summary": "How much of the variation I see comes from the measurement system itself.",
+        "notes": [
+          "Gage R&R (repeatability and reproducibility) is a measurement system analysis (MSA) study. It splits the variation in measured data into part-to-part variation and measurement variation, so I know whether the gauge is good enough before trusting the data.",
+          "## The two parts",
+          "- Repeatability (equipment variation, EV): the same operator measures the same part several times with the same gauge.",
+          "- Reproducibility (appraiser variation, AV): different operators measure the same parts.",
+          "## Typical crossed study",
+          "- About 10 parts that cover the real process range, 2 or 3 operators, 2 or 3 trials each.",
+          "- Measure in random order, and the operator should not know which part they are measuring.",
+          "- Analyse with the ANOVA method (it also shows operator × part interaction) or the Average and Range method.",
+          "## How to read the result (AIAG MSA guideline)",
+          "- %GRR under 10%: measurement system is acceptable.",
+          "- 10% to 30%: may be acceptable, depending on how critical the measurement is and the cost to improve.",
+          "- Over 30%: not acceptable, so fix the measurement system first.",
+          "- Number of distinct categories (ndc) should be 5 or more.",
+          "## If it fails",
+          "- Repeatability is large: look at the gauge, fixture, clamping or resolution.",
+          "- Reproducibility is large: look at the measuring method and operator training."
+        ],
+        "pdf": "",
+        "images": [],
+        "links": []
+      }
+    ]
+  }
+]
