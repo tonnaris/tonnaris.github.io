@@ -103,6 +103,8 @@ footer{padding:28px 0;color:var(--mute);font-size:14px}
 .slides{margin-top:28px}
 .slides iframe{width:100%;height:min(80vh,720px);border:1px solid var(--line);border-radius:12px;background:#fff}
 .slides img{width:100%;border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.demo{width:100%;height:min(78vh,680px);border:1px solid var(--line);border-radius:12px;background:#180d24}
+.dbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#2f6fb8;color:#fff!important;font-weight:700;text-decoration:none}
 .empty{color:var(--mute);border:1px dashed var(--line);border-radius:12px;padding:16px}
 </style>
 </head>
@@ -124,9 +126,10 @@ let t,tg;for(const x of data)for(const y of x.topics||[])if(slug(y.id||y.title)=
 const home=`<a href="#">All groups</a>`;
 if(t){const sl=t.pdf?`<iframe src="${esc(t.pdf)}" title="Slides for ${esc(t.title)}"></iframe><p><a href="${esc(t.pdf)}">Open the slides in a new tab</a></p>`:"";
 const im=(t.images||[]).map(p=>`<img src="${esc(p)}" alt="Slide from ${esc(t.title)}" loading="lazy">`).join("");
+const dm=t.demo?`<h3>Interactive demo</h3><p><a class="dbtn" href="${esc(t.demo)}">Open the simulator full screen</a></p><iframe class="demo" src="${esc(t.demo)}" title="${esc(t.title)}" loading="lazy"></iframe>`:"";
 const ln=(t.links||[]).map(l=>`<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("");
-view.innerHTML=`<div class="crumbs">${home} › <a href="#${slug(tg.group)}">${esc(tg.group)}</a></div><article class="read"><h2>${esc(t.title)}</h2><div class="meta">${esc([t.date,t.summary].filter(Boolean).join(" · "))}</div>${notes(t.notes)}${ln?`<h3>Links</h3><ul>${ln}</ul>`:""}<div class="slides">${sl||im?`<h3>Slides</h3>${sl}${im}`:`<p class="empty">No slides added yet.</p>`}</div></article>`;}
-else if(g){view.innerHTML=`<div class="crumbs">${home}</div><h2>${esc(g.group)}</h2><p style="margin-top:-16px;color:var(--mute)">${esc(g.about)}</p><div class="cards">${(g.topics||[]).map(t=>`<a class="kc" href="#${slug(t.id||t.title)}"><h3>${esc(t.title)}</h3><p>${esc(t.summary)}</p><span class="n">Read notes${t.pdf||(t.images||[]).length?" and slides":""}</span></a>`).join("")||`<p class="empty">No topics yet.</p>`}</div>`;}
+view.innerHTML=`<div class="crumbs">${home} › <a href="#${slug(tg.group)}">${esc(tg.group)}</a></div><article class="read"><h2>${esc(t.title)}</h2><div class="meta">${esc([t.date,t.summary].filter(Boolean).join(" · "))}</div>${notes(t.notes)}${dm}${ln?`<h3>Links</h3><ul>${ln}</ul>`:""}<div class="slides">${sl||im?`<h3>Slides</h3>${sl}${im}`:t.demo?"":`<p class="empty">No slides added yet.</p>`}</div></article>`;}
+else if(g){view.innerHTML=`<div class="crumbs">${home}</div><h2>${esc(g.group)}</h2><p style="margin-top:-16px;color:var(--mute)">${esc(g.about)}</p><div class="cards">${(g.topics||[]).map(t=>`<a class="kc" href="#${slug(t.id||t.title)}"><h3>${esc(t.title)}</h3><p>${esc(t.summary)}</p><span class="n">${t.demo?"Notes and interactive demo":"Read notes"+(t.pdf||(t.images||[]).length?" and slides":"")}</span></a>`).join("")||`<p class="empty">No topics yet.</p>`}</div>`;}
 else{view.innerHTML=`<h2>Topic groups</h2><div class="cards">${data.map(g=>`<a class="kc" href="#${slug(g.group)}"><h3>${esc(g.group)}</h3><p>${esc(g.about)}</p><span class="n">${(g.topics||[]).length} topic${(g.topics||[]).length==1?"":"s"}</span></a>`).join("")}</div>`;}
 scrollTo(0,0)}
 fetch("data/knowledge.json").then(r=>r.json()).then(d=>{data=d;render()}).catch(()=>{view.textContent="Could not load data/knowledge.json. Check it for a missing comma or quote."});

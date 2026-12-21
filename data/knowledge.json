@@ -1,5 +1,33 @@
 [
   {
+    "group": "Optics and alignment",
+    "about": "Laser module assembly: active alignment, coupling and optical power measurement.",
+    "topics": [
+      {
+        "id": "active-alignment-simulator",
+        "title": "Active alignment simulator",
+        "date": "Dec 2026",
+        "summary": "An interactive demo of how a TO-Can is actively aligned to a lens barrel.",
+        "notes": [
+          "In external optical alignment the lens barrel is fixed and the TO-Can moves on an XYZ stage. A fiber plugged into the barrel carries the coupled light to a power meter, and that reading is the feedback for every move.",
+          "## The search sequence in the demo",
+          "- Check: read the power at the start position.",
+          "- Spiral: if it is dark, scan outward in a square spiral until light is found.",
+          "- Hill climb: step in X, Y and Z toward higher power.",
+          "- Peak: sweep around the top to find the maximum power.",
+          "- Center: find the edges of the spot on each axis at a power threshold, then park in the middle of the spot area. The center is more robust than the single peak point when the spot is flat or noisy.",
+          "## How to use it",
+          "- Move the TO-Can with the arrow buttons or by clicking the power map, and watch the power reading.",
+          "- Press Auto to watch the machine run the full sequence, and New chip for another laser."
+        ],
+        "demo": "game/index.html",
+        "pdf": "",
+        "images": [],
+        "links": []
+      }
+    ]
+  },
+  {
     "group": "Quality and statistics",
     "about": "Measurement, process capability and statistical tools for qualifying and controlling processes.",
     "topics": [
